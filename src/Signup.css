@@ -1,0 +1,51 @@
+.signinbox{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+    border-radius: 10px;
+    height:max-content;
+    max-width: 450px;
+    background:linear-gradient(
+    135deg,
+    rgba(13,110,253,0.85),
+    rgba(20,185,255,0.85));
+    margin: auto;
+}
+.sign-btn1{
+    width: 120px;
+}
+
+.password-wrapper {
+  position: relative;
+  width: 90%;
+  margin: auto;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: white;        /* icon color */
+  font-size: 18px;
+}
+.signinbox {
+  position: relative; /* IMPORTANT */
+}
+
+.back-icon {
+  position: absolute;
+  top: 15px;
+  left: 25px;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+  
+}
+
+.back-icon:hover {
+  opacity: 0.8;
+}
+
